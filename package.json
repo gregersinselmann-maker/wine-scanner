@@ -1,0 +1,19 @@
+{
+  "name": "wine-scanner",
+  "version": "1.0.0",
+  "description": "Scan a wine bottle and identify maker, vintage, country, and more using Claude's vision API.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.93.0",
+    "express": "^4.21.2",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

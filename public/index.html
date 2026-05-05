@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Wine Scanner</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Wine Scanner</h1>
+      <p class="tagline">Snap a bottle. Get the story.</p>
+    </header>
+
+    <main>
+      <section id="capture" class="card">
+        <div id="preview-wrap">
+          <video id="video" autoplay playsinline muted hidden></video>
+          <img id="preview" alt="" hidden />
+          <div id="placeholder">
+            <span>Take or upload a photo of a wine label</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="start-camera" type="button">Use camera</button>
+          <button id="capture-btn" type="button" hidden>Capture</button>
+          <button id="retake-btn" type="button" hidden>Retake</button>
+          <label class="file-btn">
+            Upload photo
+            <input id="file-input" type="file" accept="image/*" hidden />
+          </label>
+        </div>
+
+        <button id="scan-btn" type="button" class="primary" hidden>
+          Identify wine
+        </button>
+      </section>
+
+      <section id="status" hidden>
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Reading the label…</p>
+      </section>
+
+      <section id="error" class="card error" hidden></section>
+
+      <section id="result" class="card" hidden>
+        <div id="result-header">
+          <h2 id="result-title"></h2>
+          <span id="result-vintage"></span>
+        </div>
+        <p id="result-maker" class="muted"></p>
+
+        <dl id="result-details"></dl>
+
+        <p id="result-tasting"></p>
+
+        <div id="result-confidence" class="confidence"></div>
+        <p id="result-notes" class="muted small"></p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
